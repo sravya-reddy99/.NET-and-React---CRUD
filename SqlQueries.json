@@ -1,0 +1,5 @@
+{
+    "Queries": {
+        "CreateRecord": "Insert Into CrudOperationTable (UserName, Age) values (@UserName, @Age)"
+    }
+}

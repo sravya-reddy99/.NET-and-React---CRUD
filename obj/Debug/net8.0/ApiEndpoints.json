@@ -1,0 +1,60 @@
+[
+  {
+    "ContainingType": "Crud_Operation.Controllers.CrudOperationController",
+    "Method": "CreateRecord",
+    "RelativePath": "api/CrudOperation/CreateRecord",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Crud_Operation.CommonLayer.Model.CreateRecordRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Crud_Operation.Controllers.CrudOperationController",
+    "Method": "DeleteRecord",
+    "RelativePath": "api/CrudOperation/DeleteRecord",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Crud_Operation.CommonLayer.Model.DeleteRecordRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Crud_Operation.Controllers.CrudOperationController",
+    "Method": "ReadRecord",
+    "RelativePath": "api/CrudOperation/ReadRecord",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Crud_Operation.Controllers.CrudOperationController",
+    "Method": "UpdateRecord",
+    "RelativePath": "api/CrudOperation/UpdateRecord",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Crud_Operation.CommonLayer.Model.UpdateRecordRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

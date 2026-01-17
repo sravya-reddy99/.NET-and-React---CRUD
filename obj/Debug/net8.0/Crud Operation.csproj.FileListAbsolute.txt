@@ -1,0 +1,45 @@
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\bin\Debug\net8.0\appsettings.json
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\bin\Debug\net8.0\Crud Operation.staticwebassets.endpoints.json
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\bin\Debug\net8.0\Crud Operation.exe
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\bin\Debug\net8.0\Crud Operation.deps.json
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\bin\Debug\net8.0\Crud Operation.runtimeconfig.json
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\bin\Debug\net8.0\Crud Operation.dll
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\bin\Debug\net8.0\Crud Operation.pdb
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\bin\Debug\net8.0\System.Data.SqlClient.dll
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\bin\Debug\net8.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\obj\Debug\net8.0\Crud Operation.csproj.AssemblyReference.cache
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\obj\Debug\net8.0\Crud Operation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\obj\Debug\net8.0\Crud Operation.AssemblyInfoInputs.cache
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\obj\Debug\net8.0\Crud Operation.AssemblyInfo.cs
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\obj\Debug\net8.0\Crud Operation.csproj.CoreCompileInputs.cache
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\obj\Debug\net8.0\Crud Operation.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\obj\Debug\net8.0\Crud Operation.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\obj\Debug\net8.0\scopedcss\bundle\Crud Operation.styles.css
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\obj\Debug\net8.0\Crud Ope.5F5A1EB4.Up2Date
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\obj\Debug\net8.0\Crud Operation.dll
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\obj\Debug\net8.0\refint\Crud Operation.dll
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\obj\Debug\net8.0\Crud Operation.pdb
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\obj\Debug\net8.0\Crud Operation.genruntimeconfig.cache
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\obj\Debug\net8.0\ref\Crud Operation.dll
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\sravy\source\repos\Crud Operation\Crud Operation\bin\Debug\net8.0\SqlQueries.json
